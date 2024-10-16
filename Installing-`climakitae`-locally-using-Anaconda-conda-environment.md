@@ -4,6 +4,14 @@
 
 Anaconda is the best python environment to install `climakitae` locally, although `climakitae` can be pip installed on Ubuntu (or other Unix variants) if you create a python virtual environment that uses python 3.9.13. More than likely you will have to compile python 3.9.13 from source and then use that as a basis for the virtual environment.
 
+## Ubuntu installation steps
+
+1. Install miniconda3: https://docs.anaconda.com/miniconda/
+2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.0.1/conda-linux-64.lock
+3. Run: `conda create -n climakitae --file conda-linux-64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
+4. Run: `conda activate climakitae`
+5. Run: `pip install numba==0.53.1 h3==3.7.4 timezonefinder==6.0.2 dask-gateway==2023.1.1 dask-geopandas==0.3.1 xclim==0.42.0`
+6. Run:  `pip install -e git+https://github.com/cal-adapt/climakitae@1.0.1#egg=climakitae`
 
 ## Windows installation steps
 
