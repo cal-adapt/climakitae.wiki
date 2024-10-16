@@ -4,6 +4,7 @@
 
 Anaconda is the best python environment to install `climakitae` locally, although `climakitae` can be pip installed on Ubuntu (or other Unix variants) if you create a python virtual environment that uses python 3.9.13. More than likely you will have to compile python 3.9.13 from source and then use that as a basis for the virtual environment.
 
+
 ## Windows installation steps
 
 1. Install Anaconda on your system: https://www.anaconda.com/
