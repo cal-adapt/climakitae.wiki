@@ -1,4 +1,4 @@
-# Installing `climakitae=1.0.1` locally using Anaconda conda environment
+# Installing `climakitae` (1.0.1) locally using Anaconda conda environment
 
 `climakitae` is primarily designed to be run in a pangeo-notebook docker image implementation of JupyterHub. The JupyterHub allows for cloud computing and user interfaces within a Jupyter Notebook. The base `climakitae` package functionality is also useful outside of this environment so there is motivation to understand how to install `climakitae` locally.
 
@@ -22,3 +22,21 @@ Anaconda is the best python environment to install `climakitae` locally, althoug
 5. Run: `conda activate climakitae`
 6. Run: `pip install numba==0.53.1 h3==3.7.4 timezonefinder==6.0.2 dask-gateway==2023.1.1 dask-geopandas==0.3.1 xclim==0.42.0`
 7. Run:  `pip install -e git+https://github.com/cal-adapt/climakitae@1.0.1#egg=climakitae`
+
+## MacOS (Apple Silicon) installation steps
+
+1. Install Anaconda on your system: https://www.anaconda.com/
+2. Install llvm and libomp using homebrew: `brew install llvm libomp`
+3. Edit .bashrc (or your preferred shell env) and add:
+```
+export CC=/opt/homebrew/opt/llvm/bin/clang
+export LDFLAGS="-L/opt/homebrew/opt/libomp/lib"
+export CPPFLAGS="-I/opt/homebrew/opt/libomp/include"
+PATH="/opt/homebrew/opt/llvm/bin:$PATH"
+```
+5. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.0.1/conda-osx-arm64.lock
+6. Open Anaconda terminal
+7. Run: `conda create -n climakitae --file conda-osx-arm64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
+8. Run: `conda activate climakitae`
+9. Run: `pip install numba==0.53.1 h3==3.7.4 timezonefinder==6.0.2 dask-gateway==2023.1.1 dask-geopandas==0.3.1 xclim==0.42.0`
+10. Run:  `pip install -e git+https://github.com/cal-adapt/climakitae@1.0.1#egg=climakitae`
