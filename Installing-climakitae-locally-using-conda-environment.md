@@ -23,7 +23,7 @@ Anaconda is the best python environment to install `climakitae` locally, althoug
 6. Run: `pip install numba==0.53.1 h3==3.7.4 timezonefinder==6.0.2 dask-gateway==2023.1.1 dask-geopandas==0.3.1 xclim==0.42.0`
 7. Run:  `pip install -e git+https://github.com/cal-adapt/climakitae@1.0.1#egg=climakitae`
 
-## MacOS (Apple Silicon) installation steps
+## MacOS installation steps
 
 1. Install Anaconda on your system: https://www.anaconda.com/
 2. Install llvm and libomp using homebrew: `brew install llvm libomp`
