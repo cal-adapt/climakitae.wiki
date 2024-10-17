@@ -1,6 +1,6 @@
-# Installing `climakitae` (1.0.1) locally using Anaconda conda environment
+# Installing `climakitae` (1.0.1) locally using conda environment
 
-`climakitae` is primarily designed to be run in a pangeo-notebook docker image implementation of JupyterHub. The JupyterHub allows for cloud computing and user interfaces within a Jupyter Notebook. The base `climakitae` package functionality is also useful outside of this environment so there is motivation to understand how to install `climakitae` locally.
+`climakitae` is primarily designed to be run in a [pangeo-notebook docker image](https://github.com/pangeo-data/pangeo-docker-images/tree/2022.09.21/pangeo-notebook) implementation of JupyterHub. The JupyterHub allows for cloud computing and user interfaces within a Jupyter Notebook. The base `climakitae` package functionality is also useful outside of this environment so there is motivation to understand how to install `climakitae` locally.
 
 Anaconda is the best python environment to install `climakitae` locally, although `climakitae` can be pip installed on Ubuntu (or other Unix variants) if you create a python virtual environment that uses python 3.9.13. More than likely you will have to compile python 3.9.13 from source and then use that as a basis for the virtual environment.
 
