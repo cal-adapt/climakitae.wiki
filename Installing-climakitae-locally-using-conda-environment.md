@@ -4,6 +4,8 @@
 
 Anaconda is the best python environment to install `climakitae` locally, although `climakitae` can be pip installed on Ubuntu (or other Unix variants) if you create a python virtual environment that uses python 3.9.13. More than likely you will have to compile python 3.9.13 from source and then use that as a basis for the virtual environment.
 
+If you want to install the `climakitaegui` package that contains the GUI tools for use with `climakitae` do these steps: https://github.com/cal-adapt/climakitaegui/wiki/Installing-climakitaegui-locally-using-conda-environment
+
 ## Ubuntu installation steps
 
 1. Install miniconda3: https://docs.anaconda.com/miniconda/
