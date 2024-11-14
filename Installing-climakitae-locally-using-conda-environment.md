@@ -36,7 +36,7 @@ export LDFLAGS="-L/opt/homebrew/opt/libomp/lib"
 export CPPFLAGS="-I/opt/homebrew/opt/libomp/include"
 PATH="/opt/homebrew/opt/llvm/bin:$PATH"
 ```
-4. Run `source .bashrc`
+4. Run `source .bashrc` (or where ever your put the lines from step 3)
 5. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.0.1/conda-osx-arm64.lock
 6. Open Anaconda terminal
 7. Run: `conda create -n climakitae --file conda-osx-arm64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
