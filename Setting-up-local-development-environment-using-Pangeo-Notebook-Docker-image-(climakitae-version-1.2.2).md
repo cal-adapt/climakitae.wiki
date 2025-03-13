@@ -30,3 +30,18 @@ This will install the needed version of xclim. Next we need to install `climakit
 
 This should allow you to import `climakitae` and/or `climakitaegui` into python on this Pangeo notebook instance. You can also use the notebooks inside the `cae-notebooks` to run code curated for use on the Cal-Adapt Analytics Engine JupyterHUB.
 
+## Making edits to codebase dynamically
+
+If you want to develop new code or edit existing code and run that code dynamically here is the general procedure.
+
+1. Use `git` to create a new branch off of the repo which by default uses the main branch:
+   - `cd ~/src/climakitae` (or `climakitaegui` if you are modifying that code repo)
+   - `git checkout -b branch-name` (branch-name is whatever you feel fits the situation)
+
+2. Open a new or existing notebook and add this cell at the top:
+   ```
+   %reload_ext autoreload
+   %autoreload 2
+   ```
+This will automatically reload any changes to the code base into memory, allowing you to make changes and then see those changes in the notebook without having to reload the kernel and re-run code already run (although you may want/need to if code has changed how those cell behave).
+
