@@ -45,3 +45,4 @@ If you want to develop new code or edit existing code and run that code dynamica
    ```
 This will automatically reload any changes to the code base into memory, allowing you to make changes and then see those changes in the notebook without having to reload the kernel and re-run code already run (although you may want/need to if code has changed how those cell behave).
 
+You can then commit any changes you desire and then push the branch up to GitHub to create a Pull Request (Only if you are part of the Cal-Adapt GitHub membership).
