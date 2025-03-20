@@ -9,7 +9,7 @@ If you want to install the `climakitaegui` package that contains the GUI tools f
 ## Ubuntu installation steps
 
 1. Install miniconda3: https://docs.anaconda.com/miniconda/
-2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.0.1/conda-linux-64.lock
+2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.0.1/conda-linux-64.lock
 3. Run: `conda create -n climakitae --file conda-linux-64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
 4. Run: `conda activate climakitae`
 5. Run: `pip install numba==0.53.1 h3==3.7.4 timezonefinder==6.0.2 dask-gateway==2023.1.1 dask-geopandas==0.3.1 xclim==0.42.0`
@@ -18,7 +18,7 @@ If you want to install the `climakitaegui` package that contains the GUI tools f
 ## Windows installation steps
 
 1. Install Anaconda on your system: https://www.anaconda.com/
-2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.0.1/conda-win-64.lock
+2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.0.1/conda-win-64.lock
 3. Open Anaconda terminal
 4. Run: `conda create -n climakitae --file conda-win-64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
 5. Run: `conda activate climakitae`
@@ -37,7 +37,7 @@ export CPPFLAGS="-I/opt/homebrew/opt/libomp/include"
 PATH="/opt/homebrew/opt/llvm/bin:$PATH"
 ```
 4. Run `source .bashrc` (or where ever your put the lines from step 3)
-5. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.0.1/conda-osx-arm64.lock
+5. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.0.1/conda-osx-arm64.lock
 6. Open Anaconda terminal
 7. Run: `conda create -n climakitae --file conda-osx-arm64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
 8. Run: `conda activate climakitae`
