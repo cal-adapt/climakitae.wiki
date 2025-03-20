@@ -9,7 +9,7 @@ If you want to install the `climakitaegui` package that contains the GUI tools f
 ## Ubuntu installation steps
 
 1. Install miniconda3: https://docs.anaconda.com/miniconda/
-2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-linux-64.lock
+2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-linux-64.lock
 3. Run: `conda create -n climakitae --file conda-linux-64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
 4. Run: `conda activate climakitae`
 5. Run: `pip install xarray==2024.11.0 xclim==0.54.0`
@@ -18,7 +18,7 @@ If you want to install the `climakitaegui` package that contains the GUI tools f
 ## Windows installation steps
 
 1. Install Anaconda on your system: https://www.anaconda.com/
-2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-win-64.lock
+2. Download the conda lockfile from the cae-environments repo: https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-win-64.lock
 3. Open Anaconda terminal
 4. Run: `conda create -n climakitae --file conda-win-64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
 5. Run: `conda activate climakitae`
@@ -28,7 +28,7 @@ If you want to install the `climakitaegui` package that contains the GUI tools f
 ## MacOS installation steps
 
 1. Install Anaconda on your system: https://www.anaconda.com/
-2. Download the conda lockfile from the cae-environments repo: ARM64: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-osx-arm64.lock Intel: https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-osx-64.lock
+2. Download the conda lockfile from the cae-environments repo: ARM64: https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-osx-arm64.lock Intel: https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-osx-64.lock
 3. Open Anaconda terminal
 4. Run: `conda create -n climakitae --file conda-osx-arm64.lock` or `conda create -n climakitae --file conda-osx-64.lock` (either in the directory with the lockfile or change the path to where it is on your system)
 5. Run: `conda activate climakitae`
