@@ -46,3 +46,16 @@ If you want to develop new code or edit existing code and run that code dynamica
 This will automatically reload any changes to the code base into memory, allowing you to make changes and then see those changes in the notebook without having to reload the kernel and re-run code already run (although you may want/need to if code has changed how those cell behave).
 
 You can then commit any changes you desire and then push the branch up to GitHub to create a Pull Request (Only if you are part of the Cal-Adapt GitHub membership).
+
+## Using Makefiles to run Docker
+
+You can use the make tools as a convenience to run the docker command. This allows you to make several different configurations and easily call them from the command line. You will first need to make sure your environment has the make tools installed. This will differ depending on your operating system. Here is a simple example Makefile that you can use as a template:
+
+https://github.com/cal-adapt/cae-environments/blob/main/local-setup/Makefiles/1.2.2/Makefile
+
+You then can simply run:
+
+`make local` or `make localaws`
+
+This will run the docker command with or without AWS S3 credentials enabled. You might require the AWS S3 credentials if you are writing data to the AE S3 bucket (Only if you are part of the Cal-Adapt: Analytics Engine team).
+
