@@ -1,4 +1,4 @@
-# Installing `climakitae` (1.4.0) locally using conda environment
+# Installing `climakitae` (latest) locally using conda environment
 
 > [!NOTE]
 > The environment files have not changed since version 1.3.0.
