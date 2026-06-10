@@ -20,7 +20,7 @@ All examples below show both `uv` and `conda` variants. Pick the one that matche
 
 ## 1. Casual install — "I just want to use it"
 
-> [NOTE] 
+> [!NOTE] 
 > Changes to the repository will only be picked up when the development team pushes a new release to PyPi. Local changes and changes to the `main` branch on github will not be reflected in your build.
 
 For users who want to import climakitae in scripts or notebooks and never touch its source code.
@@ -51,7 +51,7 @@ python -c "import climakitae; print(climakitae.__version__)"
 
 ## 2. Power-user install — "I want to modify the code"
 
-> [NOTE]
+> [!NOTE]
 > Changes to the repository will be picked up immediately when you (the user) change the code, or when you (the user) pull updates down from the `main` branch on github.
 
 For users who want to clone the repo, edit source, and have their changes picked up immediately — but who **aren't writing tests**.
