@@ -47,6 +47,20 @@ pip install climakitae
 python -c "import climakitae; print(climakitae.__version__)"
 ```
 
+### When (and How) to Update
+
+A new release for `climakitae` is deployed every 2 months or by user request, whichever comes first. Every month or so you should reinstall or force upgrade the package with:
+
+```bash
+uv pip install -U climakitae
+```
+or
+```bash
+conda activate climakitae
+pip install -U climakitae
+```
+to bring the latest changes into your environment.
+
 ---
 
 ## 2. Power-user install — "I want to modify the code"
@@ -84,6 +98,29 @@ pip install -e .
 ```bash
 python -c "import climakitae; print(climakitae.__file__)"
 # Should print a path inside your cloned repo, not site-packages/
+```
+
+### When (and How) to Upgrade:
+
+`climakitae` is under active development and changes to `main` happen daily. Power users should check at the start of every new session whether there are changes to pull with:
+
+```bash
+git status
+git pull
+```
+
+If you've made local changes that will be overwritten by a `git pull` you'll need to `git stash` them first. 
+Once you've pulled the latest changes, they will be automatically be picked up in your install. If you're having problems with changes not being picked up check for environment conflicts with multiple installs. These can usually be resolved with:
+
+```bash
+uv pip uninstall climakitae
+uv pip install -e . --no-deps
+```
+or 
+```
+conda activate climakitae
+pip uninstall climakitae
+pip install -e . --no-deps
 ```
 
 ---
